@@ -1,0 +1,17 @@
+# Виртуальные окружения и кэш Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Отчёты и выгрузки
+reports/
+*.log
+*.tmp
+
+# Файлы IDE и ОС
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
